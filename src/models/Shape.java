@@ -3,21 +3,18 @@ package models;
 import java.util.ArrayList;
 
 public class Shape {
-    // container of Points (e.g. ArrayList<Point>)
     private final ArrayList<Point> points;
 
     public Shape() {
         this.points = new ArrayList<>();
     }
 
-    // addPoint(Point) - adds to the container
     public void addPoint(Point point) {
         if (point != null) {
             points.add(point);
         }
     }
 
-    // calculatePerimeter()
     public double calculatePerimeter() {
         int size = points.size();
         if (size < 2) {
@@ -36,7 +33,6 @@ public class Shape {
         return perimeter;
     }
 
-    // getAverageSide()
     public double getAverageSide() {
         int size = points.size();
         if (size < 2) {
@@ -46,7 +42,6 @@ public class Shape {
         return calculatePerimeter() / sideCount;
     }
 
-    // getLongestSide()
     public double getLongestSide() {
         int size = points.size();
         if (size < 2) {
